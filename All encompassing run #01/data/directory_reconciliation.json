@@ -1,0 +1,16 @@
+{
+  "local": {
+    "ordinary share": 70,
+    "depository receipts": 4,
+    "preferred share": 15
+  },
+  "global": {
+    "ETF": 25,
+    "ordinary share": 56,
+    "depository receipts": 4
+  },
+  "funds": {
+    "Mutual Funds": 19,
+    "ETF": 2
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "price_caps": {"USD": 300, "KZT": 50000},
+  "price_basis": "Saved unadjusted KASE last transaction price in the listing currency; inclusive cap, before fees. No live price refresh.",
+  "snapshot_asof": "2026-11-26T10:30:00+05:00",
+  "requested_change": "Maximum per-share price USD 300 or KZT 50000 to support smaller position sizing. Apply as an eligibility filter; retain full-universe scores."
+}

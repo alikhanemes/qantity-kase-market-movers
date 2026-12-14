@@ -1,0 +1,48 @@
+{
+  "history_endpoint": "https://kase.kz/tv-charts/securities/history",
+  "snapshot_endpoint": "https://kase.kz/api/trade-results/shares",
+  "comparisons": [
+    {
+      "ticker": "HSBK",
+      "date": "2026-11-25",
+      "snapshot_board": "TQBR",
+      "snapshot_close": 370.5,
+      "archive_close": 370.5,
+      "snapshot_volkzt": 109743324,
+      "archive_turnover_kzt": 109743324.0,
+      "snapshot_share_volume": 295407,
+      "snapshot_deals": 2468,
+      "archive_deals": null,
+      "match_close": true,
+      "match_turnover_kzt": true
+    },
+    {
+      "ticker": "CCBNp",
+      "date": "2026-11-25",
+      "snapshot_board": "EQBR",
+      "snapshot_close": 5851.6,
+      "archive_close": 5851.6,
+      "snapshot_volkzt": 386433,
+      "archive_turnover_kzt": 386433.0,
+      "snapshot_share_volume": 66,
+      "snapshot_deals": 23,
+      "archive_deals": null,
+      "match_close": true,
+      "match_turnover_kzt": true
+    },
+    {
+      "ticker": "NVDA_KZ",
+      "date": "2026-11-25",
+      "snapshot_board": "TQKD",
+      "snapshot_close": 147,
+      "archive_close": 147.0,
+      "snapshot_volkzt": 190248984.36,
+      "archive_turnover_kzt": 190248984.36,
+      "snapshot_share_volume": 2812,
+      "snapshot_deals": 363,
+      "archive_deals": null,
+      "match_close": true,
+      "match_turnover_kzt": true
+    }
+  ]
+}

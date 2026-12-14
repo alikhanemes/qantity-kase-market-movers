@@ -1,0 +1,7 @@
+{
+  "sources": [
+    {"id": "freedom", "publisher": "Freedom", "remit": "broker", "kind": "local", "path": "research/inbox/freedom.html", "enabled": false, "authorized": false, "publication_time": null, "author": null, "tickers": [], "max_age_days": 3, "note": "Set an approved first-party or licensed feed/document. Do not scrape private channels or bypass access controls."},
+    {"id": "alatau", "publisher": "Alatau City Invest", "remit": "broker", "kind": "local", "path": "research/inbox/alatau.pdf", "enabled": false, "authorized": false, "publication_time": null, "author": null, "tickers": [], "max_age_days": 3},
+    {"id": "manager-letters", "publisher": "To be configured", "remit": "strategist", "kind": "local", "path": "research/inbox/manager-letter.html", "enabled": false, "authorized": false, "publication_time": null, "author": null, "tickers": [], "max_age_days": 90, "original_horizon": null, "upstream_id": null}
+  ]
+}

@@ -1,0 +1,64 @@
+﻿market,date,window_role,source_url
+KASE local,2026-10-28,return_baseline,https://kase.kz/api/calendar
+KASE local,2026-10-29,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-10-30,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-02,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-03,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-04,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-05,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-06,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-09,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-10,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-11,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-12,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-13,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-16,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-17,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-18,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-19,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-20,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-23,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-24,20_session_window,https://kase.kz/api/calendar
+KASE local,2026-11-25,20_session_window,https://kase.kz/api/calendar
+KASE Global,2026-10-27,return_baseline,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-10-28,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-10-29,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-10-30,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-02,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-03,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-04,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-05,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-06,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-09,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-10,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-12,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-13,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-16,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-17,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-18,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-19,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-20,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-23,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-24,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global,2026-11-25,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-10-28,return_baseline,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-10-29,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-10-30,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-02,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-03,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-04,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-05,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-06,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-09,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-10,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-11,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-12,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-13,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-16,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-17,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-18,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-19,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-20,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-23,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-24,20_session_window,https://kase.kz/en/information/news/show/1580912
+KASE Global (KZT),2026-11-25,20_session_window,https://kase.kz/en/information/news/show/1580912

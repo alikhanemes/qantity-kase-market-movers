@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "registry": 195,
+  "screen": 168,
+  "stocks": 141,
+  "ETFs": 27,
+  "profiles": 195,
+  "watchlist": 24,
+  "alternates": 5,
+  "review_candidates": 38,
+  "supplemental_lookups": 6,
+  "case_sensitive_ids_reconciled": true,
+  "session_state_arithmetic": true,
+  "medians_require_20_observations": true,
+  "watchlist_price_caps": {
+    "USD": 300,
+    "KZT": 50000
+  },
+  "price_eligible_stocks": 103,
+  "watchlist_prices_within_caps": true,
+  "watchlist_price_date": "2026-11-25"
+}

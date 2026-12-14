@@ -1,0 +1,9 @@
+# QAntity KASE Market Movers
+
+The active project researches public KASE market moves. Follow [SCHEDULE_PROMPT_V2.md](SCHEDULE_PROMPT_V2.md), [official data conventions](docs/LIVE_SOURCES.md), and [worker contracts](docs/AGENT_CONTRACTS.md).
+
+- Run on verified KASE trading days. Check the original calendar in Python and current original KASE market notices before market capture or research dispatch. Use 08:00 Astana (UTC+5) as the evidence cutoff and report actual collection and publication times. On closed or unverified dates, post a skip in chat and create zero dated files.
+- Discover the universe from every tab in the public KASE Daily Trading Results. Match exact local tickers, modes, price bases and completed sessions. Screen for net gains of at least 2% from the previous usable saved run. Include every verified qualifying move and visible coverage gaps.
+- Keep launches, public source receipts, immutable inputs and reports in one `runs/YYYY-MM-DD/movers/` directory. Keep private portfolio information outside the workflow. Account activity and order instructions are out of scope.
+- Use `gpt-6-luna` low at Standard speed, at most three simultaneous workers. Use the signed-in ephemeral, public-packet, read-only CLI policy and require a same-day synthetic canary pass. The parent uses live web for requests from the workers and verifies originals before passing back narrowly scoped public receipts. Actual worker tool events reject the response. Preserve failures, use the parent-only public fallback if needed and disclose coverage. Use no substitute worker model or paid API.
+- Preserve prior dated runs, `All encompassing run #01/`, `config/watchlist.json`, profiles and everything in `portfolio/`. Archived council materials and original replay code support historical audit.

@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.qantity-test-*/
+
+# Private portfolio snapshots and historical execution/reviewer logs.
+/portfolio/
+/runs/
+/config/portfolio_confirmation.json
+/setup_checks/
+
+# Downloaded dependencies, caches and local credentials.
+vendor/
+cache/
+.venv/
+venv/
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+auth.json
+credentials.json
+*.log

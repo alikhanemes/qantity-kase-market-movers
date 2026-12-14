@@ -1,0 +1,7 @@
+﻿change,ticker,currency,last_price,price_cap,reason
+removed,AAPL_KZ,USD,350.04,300,above_price_cap
+removed,META_KZ,USD,578.23,300,above_price_cap
+removed,MSFT_KZ,USD,480.5,300,above_price_cap
+added,VZ_KZ,USD,47.92,300,next_highest_ranked_price_eligible_listing
+added,CCBNp,KZT,5851.6,50000,next_highest_ranked_price_eligible_listing
+added,F_KZ,USD,11.8,300,next_highest_ranked_price_eligible_listing

@@ -1,0 +1,247 @@
+{
+  "KSPI": {
+    "evidence": "The November 10 notice schedules a December 9 meeting with dividend approval on the agenda; the November 9 attachment verifies Q3/9M 2026 results despite its headline typo.",
+    "risk": "Dividend proposal is not an approved payment or entitlement; historical quotes and daily deal-count gaps remain.",
+    "next_check": "Read December 9 resolutions and separately verify approved amount, record date and payment date; check current local depth.",
+    "source_urls": [
+      "https://kase.kz/en/information/news/show/1580049",
+      "https://kase.kz/files/emitters/KSPI/kspi_relizs_091126_en.pdf"
+    ],
+    "review": "Full 20-session liquidity supports inclusion. Verified the reporting-year typo against the attached issuer release; meeting agenda does not establish a declared dividend."
+  },
+  "GOOG_KZ": {
+    "evidence": "The November 4 exchange notice schedules resumption of the affected repo trading on December 9; its cash-share history is complete through November 25.",
+    "risk": "20-session local price decline of 16.22%; repo restriction scope, USD/KZT exposure and historical quotes.",
+    "next_check": "Confirm affected repo modes resume December 9 and inspect current cash-share depth; obtain historical deal counts.",
+    "source_urls": [
+      "https://kase.kz/en/information/news/show/1579574"
+    ],
+    "review": "Matched GOOG_KZ's numbered notice block, not XOM_KZ/CVX_KZ dates in the same article. Decline is a monitoring risk, not an assumed bargain."
+  },
+  "PYPL_KZ": {
+    "evidence": "The October 29 notice schedules resumption of affected repo trading on December 7; all 20 local sessions have verified trades.",
+    "risk": "Repo restrictions do not imply a cash-share suspension or a verified dividend entitlement; USD/KZT and execution exposure.",
+    "next_check": "Confirm December 7 repo resumption and current local order-book depth; obtain historical deal counts.",
+    "source_urls": [
+      "https://kase.kz/en/information/news/show/1579005"
+    ],
+    "review": "PYPL_KZ has its own December 7 date; AEP_KZ's November 12 date in the same notice is inapplicable."
+  },
+  "BAC_KZ": {
+    "evidence": "The October 28 exchange notice schedules affected repo trading to resume December 7, within the monitoring horizon.",
+    "risk": "Repo-only restriction and USD/KZT exposure; quoted bid/ask is historical and crossed.",
+    "next_check": "Confirm December 7 resumption for BAC_KZ specifically; check cash-share depth and historical deal counts.",
+    "source_urls": [
+      "https://kase.kz/en/information/news/show/1578686"
+    ],
+    "review": "Used BAC_KZ's numbered block in the multi-instrument article. Dates belonging to ETFs, NEM_KZ or QCOM_KZ were not propagated."
+  },
+  "HSBK": {
+    "evidence": "The November 23 financial-results notice adds fresh issuer evidence to complete, high-turnover local trading through November 25.",
+    "risk": "Historical quotes do not establish current depth; consolidated disclosure needs ongoing review.",
+    "next_check": "Check the latest results attachment and live depth; obtain historical daily deal counts.",
+    "review": "Ordinary-share spot check passed exact ticker, ISIN, currency, current status, close and KZT turnover against detail, daily and archive sources."
+  },
+  "CCBN": {
+    "evidence": "The November 5 exchange decision admitted the bank to digital-asset platforms; this is an operational development, not an earnings result.",
+    "risk": "CCBN and CCBNp share Bank CenterCredit issuer exposure; holding both concentrates exposure to the same bank. Platform admission does not quantify earnings.",
+    "next_check": "Review combined Bank CenterCredit position size, implementation disclosures and current price at or below KZT 50000; compare preferred and ordinary rights.",
+    "review": "Compared with CCBNp under the same issuer. CCBN has much higher observed KZT turnover; only the ordinary listing clears the cutoff."
+  },
+  "KMGZ": {
+    "evidence": "Complete local trading through November 25 supports monitoring; the announced December 24 shareholder meeting falls beyond this run's December 17 horizon.",
+    "risk": "A nearly unchanged recent price does not establish low fundamental risk; historical quotes and deal-count gaps remain.",
+    "next_check": "Monitor disclosures through December 17 and current depth; do not count the December 24 meeting as an in-horizon catalyst.",
+    "review": "Verified the meeting falls outside the horizon and receives no forward-event credit. Full liquidity history supports inclusion independently."
+  },
+  "KEGC": {
+    "evidence": "KASE's November 10 announcement states dividends were paid November 9; the detail table records October 8 approval, October 14 record date and November 1 payment start.",
+    "risk": "Payment date is not an ex-date; historical quotes and missing deal-count history limit execution assessment.",
+    "next_check": "Check current depth and any new dividend decisions; preserve approval, record and actual payment dates separately.",
+    "source_urls": [
+      "https://kase.kz/en/information/news/show/1580087",
+      "https://kase.kz/en/investors/shares/KEGC"
+    ],
+    "review": "Supplemental dividend-table check resolves separate date roles. Record date precedes the calculation window; actual payment alone does not justify an ex-dividend return adjustment."
+  },
+  "NKE_KZ": {
+    "evidence": "The November 24 exchange notice suspends specified repo transactions from November 25 and schedules resumption December 3.",
+    "risk": "Repo-only restriction; local turnover is substantially lower than the largest Global names and quotes are historical.",
+    "next_check": "Confirm December 3 repo resumption, current cash-share depth and historical deal counts.",
+    "source_urls": [
+      "https://kase.kz/en/information/news/show/1581052"
+    ],
+    "review": "Full 20-session history and median above KZT 1m support core classification. Repo settlement cutoff is not relabeled a record date."
+  },
+  "AAPL_KZ": {
+    "evidence": "All 20 sessions through November 25 traded; the November 5 notice's scheduled repo resumption was November 16 and earns no forward-event credit.",
+    "risk": "The repo notice contains a 2025 suspension-year typo; current execution depth and USD/KZT exposure still need checking.",
+    "next_check": "Verify current trading mode availability and depth; do not reuse the notice's inconsistent suspension year as a current event.",
+    "source_urls": [
+      "https://kase.kz/en/information/news/show/1579753"
+    ],
+    "review": "Preserved the original notice and its inconsistent year. Explicit November 16, 2026 resumption is already past; no event uplift through December 17."
+  },
+  "AIRA": {
+    "evidence": "November 12 financial results and the November 13 chairman statement provide recent issuer evidence alongside complete local trading.",
+    "risk": "Issuer disclosures require continuing review; no live executable quote or historical daily deal counts are available.",
+    "next_check": "Review subsequent operating disclosures and current local depth; keep AIRAd receipts separate from AIRA shares.",
+    "review": "Ordinary listing selected on its own KASE price and turnover. Depositary receipt AIRAd remains reconciliation-only, avoiding duplicate stock counts."
+  },
+  "KZTO": {
+    "evidence": "The November 23 nine-month results are fresh operating evidence; the November 17 MunaiTas distribution notice concerns a subsidiary paying its participants.",
+    "risk": "Subsidiary distribution is not a declared dividend on KZTO shares; historical depth and deal-count gaps remain.",
+    "next_check": "Monitor parent-level results and dividend decisions; do not infer KZTO record or payment dates from the subsidiary notice.",
+    "source_urls": [
+      "https://kase.kz/en/information/news/show/1580529"
+    ],
+    "review": "Removed a false parent-share dividend interpretation. The subsidiary event remains documented without creating a KZTO corporate-action adjustment."
+  },
+  "KZAP": {
+    "evidence": "Through November 25, full local trading and high turnover support monitoring despite a 15.76% unadjusted 20-session decline; no material announcement was found in the checked 30-day feed.",
+    "risk": "Large period decline without a verified explanatory event; local execution and historical deal-count uncertainty.",
+    "next_check": "Look for subsequent issuer explanations and check live local depth before interpreting the decline.",
+    "review": "Selection is liquidity-led. Absence of matched material evidence earns no news or event bonus; the negative price move is not treated as an investment thesis."
+  },
+  "OXY_KZ": {
+    "tier": "conditional",
+    "evidence": "The October 29 notice schedules affected repo trading to resume December 14, but one of the 20 sessions is unavailable.",
+    "risk": "Incomplete history prevents a full turnover median and five-session return; missing bar is not verified no trading.",
+    "next_check": "Resolve the unavailable session in data/session_panel.csv, verify December 14 repo resumption and current cash-share depth before promoting to core.",
+    "source_urls": [
+      "https://kase.kz/en/information/news/show/1578876"
+    ],
+    "review": "Missing-data sensitivity review: 19/20 supported sessions, no full median or 5-session return. Final rubric reserves the maximum volatility penalty for incomplete return pairs, keeping OXY_KZ outside the top 24. December 14 repo resumption is correctly scoped to OXY_KZ, excluding ETF dates in the same notice."
+  },
+  "KZTK": {
+    "evidence": "The November 10 announcement reports the board's November 2 decision on an uncommitted trade-finance facility of at least 10% of equity.",
+    "risk": "An uncommitted facility is not evidence of drawn debt; compare financing disclosures and preferred-share rights separately.",
+    "next_check": "Check facility implementation disclosures and current ordinary-share depth; obtain historical deal counts.",
+    "source_urls": [
+      "https://kase.kz/en/information/news/show/1580046"
+    ],
+    "review": "Distinguished board decision from loan drawdown. Ordinary turnover exceeds KZTKp turnover; preferred line remains below the cutoff."
+  },
+  "KO_KZ": {
+    "evidence": "An October 19 notice, found in the older-announcement buffer, schedules affected repo trading to resume December 3.",
+    "risk": "Older notice may be superseded; USD/KZT exposure and local depth must be checked.",
+    "next_check": "Confirm December 3 repo resumption and check for amendments; verify current depth and daily deal-count history.",
+    "source_urls": [
+      "https://kase.kz/en/information/news/show/1578142"
+    ],
+    "review": "Forward-event credit comes from the verified dated October 19 notice, while recent-news credit remains zero. No dividend amount or record date inferred."
+  },
+  "BAST": {
+    "tier": "conditional",
+    "evidence": "The October 27 issuer attachment confirms December 11, 2026 absentee voting/meeting on auditor selection, resolving the exchange notice's dateline typo.",
+    "risk": "Median daily turnover is only about KZT 114k; frequent small prints do not imply capacity for a meaningful order.",
+    "next_check": "Verify practical order-book depth and December 11 meeting outcome before treating the listing as executable; do not infer a capital raise.",
+    "source_urls": [
+      "https://kase.kz/files/emitters/BAST/bast_special_shareholders_meeting_info_111226_128.pdf"
+    ],
+    "review": "Supplemental attachment confirms the year and auditor-selection agenda. Event/frequency points lift rank, but low turnover warrants conditional status."
+  },
+  "META_KZ": {
+    "evidence": "All 20 local sessions through November 25 traded with about KZT 50.0m median turnover; no material issuer announcement was found in the checked 30-day KASE feed.",
+    "risk": "Local 20-session decline of 9.25%; USD/KZT exposure and historical quotes.",
+    "next_check": "Check current local depth and new issuer/exchange disclosures; obtain historical deal counts.",
+    "review": "Included on complete local liquidity, with no unsupported news or event uplift."
+  },
+  "KCEL": {
+    "evidence": "The November 18 notice postponed a joint shareholder meeting because of insufficient quorum; all 20 trading sessions are supported.",
+    "risk": "Postponement is not evidence that resolutions were passed; comparatively modest daily turnover.",
+    "next_check": "Find subsequent meeting results or further postponements and check current local depth.",
+    "source_urls": [
+      "https://kase.kz/en/information/news/show/1580685"
+    ],
+    "review": "Kept announcement and meeting dates separate. The November meeting is past, so no forward-event bonus applies."
+  },
+  "NVDA_KZ": {
+    "tier": "conditional",
+    "evidence": "High local turnover is offset by a 22.89% close-to-close jump on November 23; the November 20 notice schedules affected repo trading to resume December 4.",
+    "risk": "Large unadjusted local price discontinuity and 6.81% daily volatility; corporate action or anomalous print remains unresolved.",
+    "next_check": "Reconcile November 20/23 KASE prints and any corporate-action adjustment; verify December 4 repo resumption and current depth before promoting to core.",
+    "source_urls": [
+      "https://kase.kz/en/information/news/show/1580898"
+    ],
+    "review": "Required Global spot check passes detail/daily/archive price and turnover. This validates source consistency, not the economic cause of the November 23 jump; penalty and conditional status remain."
+  },
+  "MSFT_KZ": {
+    "evidence": "Complete local trading through November 25 shows about KZT 34.3m median turnover and a 9.71% 20-session decline, without matched material KASE news.",
+    "risk": "Daily volatility of 4.12%, USD/KZT exposure and historical quotes.",
+    "next_check": "Inspect current local depth and fresh disclosures; obtain historical deal counts.",
+    "review": "Complete local series supports rank; missing issuer evidence is not replaced with primary-U.S.-market data."
+  },
+  "PFE_KZ": {
+    "evidence": "All 20 local sessions through November 25 traded with about KZT 29.9m median turnover; the 4.35% period return has no verified catalyst in the checked feed.",
+    "risk": "USD/KZT exposure and historical execution evidence; price gain alone does not establish a thesis.",
+    "next_check": "Check new issuer/exchange announcements, current depth and historical deal counts.",
+    "review": "Liquidity-led inclusion with no assumed event explanation for its positive period return."
+  },
+  "CRM_KZ": {
+    "evidence": "Full local history through November 25 supports about KZT 28.8m median turnover, but the unadjusted 20-session return is -20.21%.",
+    "risk": "Large period decline has no verified cause in the checked material-news feed; USD/KZT and local depth exposure.",
+    "next_check": "Check for explanatory issuer or corporate-action evidence and live depth; obtain historical deal counts.",
+    "review": "The fall is a reason to investigate, not a low-valuation signal. No single daily move exceeds the configured 15% threshold."
+  },
+  "SBUX_KZ": {
+    "evidence": "Complete local trading through November 25 and about KZT 28.2m median turnover put it narrowly above the monitoring cutoff; no material KASE news was matched.",
+    "risk": "Historical deal-count and live-depth gaps can change relative ranking.",
+    "next_check": "Verify current KASE price remains at or below USD 300, local depth and historical daily deal counts.",
+    "review": "Price-capped rank 20: complete local liquidity and saved price USD 106.45 support eligibility. Full-universe score is unchanged."
+  },
+  "T_KZ": {
+    "review": "Price-capped rank 21. Complete history and saved price below USD 300 support inclusion; no price-momentum bonus is used.",
+    "evidence": "All 20 local sessions through November 25 traded with KZT 24.48m median turnover; saved local price is USD 23.22.",
+    "risk": "Historical deal-count and live-depth gaps could change rank.",
+    "next_check": "Verify current KASE price at or below USD 300, live depth and daily deal-count history."
+  },
+  "VZ_KZ": {
+    "review": "Price-capped rank 22, promoted after three higher-priced listings were excluded. Unchanged full-universe rank 25; period gains earn no ranking points.",
+    "evidence": "All 20 local sessions through November 25 traded with KZT 24.16m median turnover; saved local price USD 47.92 clears the cap.",
+    "risk": "USD/KZT exposure, historical quotes and incomplete deal-count evidence.",
+    "next_check": "Verify current local price at or below USD 300, order-book depth and new issuer evidence."
+  },
+  "CCBNp": {
+    "review": "Price-capped rank 23, full-universe rank 26. Passes the cap and minimum core turnover threshold, but ordinary CCBN is the same issuer and carries overlapping bank risk.",
+    "evidence": "All 20 local sessions through November 25 traded with KZT 1.09m median turnover; the exact preferred-convertible identity passed the spot check and saved price is KZT 5851.60.",
+    "risk": "Shared Bank CenterCredit issuer exposure with CCBN; preferred/conversion rights differ and turnover is much lower than the ordinary line.",
+    "next_check": "Verify current price at or below KZT 50000, preferred dividend/conversion terms and current depth; assess CCBN and CCBNp together when sizing the bank exposure."
+  },
+  "F_KZ": {
+    "review": "Price-capped rank 24, full-universe rank 27. No forward-event bonus applies; complete history and the next eligible score earn inclusion.",
+    "evidence": "All 20 local sessions through November 25 traded with KZT 1.01m median turnover; saved price USD 11.80 clears the cap. The October 30 repo notice's November 12 resumption is already past.",
+    "risk": "Median turnover only slightly exceeds KZT 1m; USD/KZT exposure and historical quotes limit execution confidence.",
+    "next_check": "Verify current KASE price at or below USD 300, practical depth and repo-mode availability; obtain daily deal-count history."
+  },
+  "RAHT": {
+    "review": "First price-eligible alternate: November 25 chairman election is fresh governance evidence, but median turnover KZT 695k yields a score 0.7299 below F_KZ. Saved KZT 17800 price passes the cap."
+  },
+  "AMZN_KZ": {
+    "review": "Second price-eligible alternate: saved price USD 237.49 passes the cap; complete history but lower median turnover and no material-event bonus leave it below F_KZ."
+  },
+  "KZTKp": {
+    "review": "Third price-eligible alternate: saved KZT 26095 price passes the cap, but KZT 599k median turnover trails the selected Kazakhtelecom ordinary line. Share-class rights and issuer concentration need joint review."
+  },
+  "ASBN": {
+    "review": "Fourth price-eligible alternate: saved KZT 10.42 price and complete local trading pass eligibility, but KZT 8.58m turnover and no matched material-news bonus leave its score below F_KZ."
+  },
+  "NEM_KZ": {
+    "review": "Near-cutoff missing-data case: 19/20 supported sessions and an explicitly scheduled November 27 repo resumption. Filling the missing session could change rank, but the cached archive cannot establish trading or no trading; retain the coverage penalty and flag for future verification."
+  },
+  "GB_ALTN": {
+    "review": "Fifth price-eligible alternate: saved KZT 4544.99 price passes the cap; KZT 6.46m median turnover and no verified explanatory news for its 17.06% period decline leave it below F_KZ."
+  },
+  "TSLA_KZ": {
+    "review": "Complete local history but KZT 6.71m median turnover and 4.98% daily volatility. No matched material evidence compensates for lower turnover relative to the cutoff; primary-market liquidity is not substituted."
+  },
+  "NFLX_KZ": {
+    "review": "Complete local history and KZT 5.71m median turnover remain below the selected Global names. No verified corporate action is assumed merely from its negative period return."
+  },
+  "FRHC_KZ": {
+    "review": "Complete local history through November 25, KZT 5.33m median turnover, 7.80% five-session gain and -3.54% period return. The recent rise earns no positive points; lower local liquidity leaves it outside the shortlist."
+  },
+  "JNJ_KZ": {
+    "review": "Full local history but median turnover KZT 995k and official November class 2, overriding directory class 1. The October 15 notice schedules repo resumption November 26, a Global closure day; verify the next executable session rather than assuming cash trading is available that date."
+  }
+}

@@ -1,0 +1,196 @@
+﻿ticker,registry_class,november_pdf_class,effective_class,comparison,listing_date,source_url
+ABT_KZ,2,2,2,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AMD_KZ,1,1,1,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AIR_KZ,3,3,3,match,2022-04-20,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+BABAd,1,1,1,match,2026-01-09,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+GOOG_KZ,1,1,1,match,2024-04-24,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AMZN_KZ,1,1,1,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AAL_KZ,1,1,1,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AEP_KZ,2,2,2,match,2021-12-10,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+ANT_KZ,3,,3,not in month-start list,2026-11-19,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AAPL_KZ,1,1,1,match,2019-03-06,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+T_KZ,1,1,1,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+BIDUd,1,1,1,match,2026-01-09,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+BAC_KZ,1,1,1,match,2013-11-07,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+BIIB_KZ,3,3,3,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+HYG_KZ,1,1,1,match,2022-08-10,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+LQD_KZ,1,1,1,match,2022-08-10,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AVGO_KZ,1,1,1,match,2026-08-24,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+CRC_KZ,2,2,2,match,2026-08-24,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+CAT_KZ,2,1,1,class discrepancy,2021-12-28,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+CVX_KZ,2,2,2,match,2026-06-19,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+C_KZ,2,2,2,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+COP_KZ,2,1,1,class discrepancy,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+HEPSd,1,1,1,match,2026-01-30,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+XOM_KZ,2,2,2,match,2019-03-26,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+F_KZ,1,1,1,match,2019-03-14,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+FTNT_KZ,3,3,3,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+FLGB_KZ,1,1,1,match,2023-05-10,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+FCX_KZ,1,1,1,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+GALP_KZ,2,3,3,class discrepancy,2026-08-24,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+IBM_KZ,2,3,3,class discrepancy,2021-12-28,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+INTC_KZ,1,1,1,match,2019-03-14,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+PHO_KZ,1,1,1,match,2021-06-18,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+QQQ_KZ,1,1,1,match,2024-05-23,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+IBIT_KZ,1,1,1,match,2026-06-19,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+ETHA_KZ,2,3,3,class discrepancy,2026-06-19,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+EWQ_KZ,1,1,1,match,2023-05-10,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+SLV_KZ,1,1,1,match,2026-03-04,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+FXI_KZ,1,1,1,match,2025-10-10,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+ICLN_KZ,1,1,1,match,2021-05-24,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+IGLB_KZ,1,1,1,match,2023-02-20,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+TLT_KZ,1,1,1,match,2024-10-16,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+JNJ_KZ,1,2,2,class discrepancy,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+JPM_KZ,1,2,2,class discrepancy,2021-12-10,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+MTB_KZ,2,2,2,match,2021-12-10,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+M_KZ,3,3,3,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+MRVL_KZ,3,,3,not in month-start list,2026-11-03,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+MA_KZ,3,2,2,class discrepancy,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+META_KZ,1,1,1,match,2019-03-06,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+MU_KZ,1,1,1,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+MSFT_KZ,1,1,1,match,2019-03-06,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+BOTZ_KZ,1,1,1,match,2023-12-28,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+URA_KZ,1,1,1,match,2022-08-10,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+MRNA_KZ,1,1,1,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+NBIS_KZ,1,1,1,match,2026-09-02,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+NFLX_KZ,1,1,1,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+NEM_KZ,1,2,2,class discrepancy,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+NKE_KZ,1,1,1,match,2019-03-14,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+NVDA_KZ,1,1,1,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+OXY_KZ,1,1,1,match,2023-08-23,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+ORCL_KZ,1,1,1,match,2024-12-13,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+PYPL_KZ,1,1,1,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+PFE_KZ,1,1,1,match,2019-03-14,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+BITI_KZ,1,1,1,match,2025-11-14,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+BITO_KZ,1,1,1,match,2023-12-01,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+ETHT_KZ,1,1,1,match,2025-11-14,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+QCOM_KZ,2,2,2,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+CRM_KZ,1,1,1,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+SNDK_KZ,2,2,2,match,2026-09-02,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+SKHYd,3,,3,not in month-start list,2026-11-03,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+SPCX_KZ,1,1,1,match,2026-06-19,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+GLD_KZ,1,1,1,match,2020-09-30,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+BIL_KZ,1,1,1,match,2019-10-24,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+SPY_KZ,1,1,1,match,2015-08-28,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+SBUX_KZ,1,1,1,match,2019-03-06,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+TSLA_KZ,1,1,1,match,2019-03-14,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+TXN_KZ,3,3,3,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+BA_KZ,1,1,1,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KO_KZ,1,1,1,match,2019-03-14,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+XLP_KZ,1,1,1,match,2022-08-10,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+XLU_KZ,1,1,1,match,2022-08-10,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+DIS_KZ,3,3,3,match,2022-09-07,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+UBER_KZ,2,2,2,match,2021-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+GDX_KZ,1,1,1,match,2022-08-10,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+VZ_KZ,1,1,1,match,2021-12-10,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+SOLZ_KZ,2,2,2,match,2026-06-19,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+EXCS,3,3,3,match,2019-09-20,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+EXCSp,3,3,3,match,2019-09-20,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+FHRP,3,3,3,match,2023-12-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AKRL,3,3,3,match,2014-06-10,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+ADLA,3,3,3,match,2013-04-04,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AIRA,1,1,1,match,2024-01-19,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AIRAd,1,3,3,class discrepancy,2024-08-08,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+ALMS,3,3,3,match,2015-03-16,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AKZM,1,1,1,match,2016-06-28,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AZNO,3,3,3,match,2005-02-21,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AZNOp,3,3,3,match,2005-02-21,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AMGZp,1,1,1,match,2011-11-10,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AKGR,3,3,3,match,2020-12-29,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+TSBN,3,3,3,match,2003-06-24,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+TSBNp,3,3,3,match,2003-06-24,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+FHJIag,2,2,2,match,2020-12-29,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+FHJIds,2,2,2,match,2020-12-29,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+FHJIhm,1,1,1,match,2020-12-29,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+FHJIpc,2,2,2,match,2019-12-31,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+ALTV,3,3,3,match,2017-09-29,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+ALMT,3,3,3,match,2026-01-21,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AMAN,3,3,3,match,2014-01-21,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+ASKQ,3,3,3,match,2023-10-13,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+ASKQp,3,3,3,match,2023-10-13,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+ATEC,3,3,3,match,2015-10-27,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+GB_ALTN,1,1,1,match,2021-05-24,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AAFD,3,3,3,match,2021-09-15,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+AMXP,3,3,3,match,2018-11-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+ASTL,3,3,3,match,2006-04-05,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KATR,3,3,3,match,2008-12-09,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KATRp,3,3,3,match,2008-12-09,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+CCBN,1,1,1,match,1999-08-13,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+CCBNp,1,1,1,match,2018-11-14,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+INBNp,3,3,3,match,2012-04-27,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+BAST,1,1,1,match,2014-12-22,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+BSUL,1,1,1,match,1998-08-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+BCCI_cc,1,1,1,match,2017-07-24,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+BCCIbe,1,1,1,match,2022-08-24,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+BCCIeur,3,3,3,match,2026-04-09,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+BCCIrb,1,1,1,match,2021-01-20,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+BCCIwah,1,1,1,match,2025-03-26,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KASXf,1,1,1,match,2026-04-09,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+MBM_f,1,1,1,match,2026-04-09,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KSNF,3,3,3,match,2012-01-20,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+CSEC,3,3,3,match,2021-05-28,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+CSECfe,2,1,1,class discrepancy,2015-07-09,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+CSECgm,2,2,2,match,2015-12-21,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+CSECtf,2,1,1,class discrepancy,2021-12-30,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+CRMG,3,3,3,match,2018-01-19,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+EKTN,3,3,3,match,2006-08-08,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+SATC,3,3,3,match,2008-01-03,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+SATCp,3,3,3,match,2009-10-08,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+ASBN,1,1,1,match,2013-03-20,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+TMLZ,3,3,3,match,2005-12-05,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+FFIN,3,3,3,match,2016-11-03,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+FFIN_or,1,1,1,match,2017-07-21,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+FFINgw,2,2,2,match,2019-12-19,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+FRHC_KZ,1,1,1,match,2018-12-25,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+EXPA,3,3,3,match,2017-10-31,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+HSBK,1,1,1,match,1998-09-16,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+HSBKd,1,1,1,match,2020-07-15,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+HFINhp,1,3,3,class discrepancy,2021-05-28,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+HFINhs,1,3,3,class discrepancy,2021-05-28,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+HFINhv,2,3,3,class discrepancy,2016-04-11,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+HKGMhg,3,3,3,match,2022-06-06,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KZHR,3,3,3,match,2016-09-29,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KASE,1,1,1,match,2016-05-27,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KSPI,1,1,1,match,2018-05-28,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KSPId,1,1,1,match,2020-12-14,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KZIK,3,3,3,match,2009-11-09,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KZTK,1,1,1,match,1997-10-16,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KZTKp,1,1,1,match,1997-10-16,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KZAZ,3,3,3,match,2017-05-02,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KZTO,1,1,1,match,2012-11-05,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KCEL,1,1,1,match,2012-11-29,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KEGC,1,1,1,match,2014-11-03,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KMGD,1,1,1,match,2016-05-26,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+LNPT,3,3,3,match,2008-12-03,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KOZN,3,3,3,match,2014-12-15,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+LZGR,3,3,3,match,2018-08-27,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+ASLF,3,3,3,match,2018-08-27,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+SKSL,3,3,3,match,2017-05-26,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+LOGC,3,3,3,match,2012-12-11,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+RAHT,1,1,1,match,2004-02-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+MKBW,3,3,3,match,2022-04-11,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+MMGZ,3,3,3,match,1997-10-16,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+MMGZp,1,1,1,match,1997-10-16,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+MATN,3,3,3,match,2012-12-06,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+MREK,3,3,3,match,2008-06-06,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KZAP,1,1,1,match,2018-11-26,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KZAPd,1,1,1,match,2018-12-21,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+KMGZ,1,1,1,match,2015-07-27,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+NRBN,3,3,3,match,2004-06-25,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+NRBNp6,3,3,3,match,2003-07-17,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+PHYS,3,3,3,match,2015-11-16,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+RGBR,3,3,3,match,2006-08-07,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+RGBRp,3,3,3,match,2010-04-30,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+SAS_,3,3,3,match,2012-11-05,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+SHZN,3,3,3,match,2013-08-12,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+SHUP,3,3,3,match,2017-08-21,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+SABR,3,3,3,match,2020-08-04,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+SABRp,3,3,3,match,2022-07-19,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+CORE_KZ,3,3,3,match,2026-01-19,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+STDIprm,3,3,3,match,2026-07-29,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+TPIB,3,3,3,match,2020-09-30,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+IFDR,1,1,1,match,2007-10-22,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+TRRX,3,3,3,match,2025-11-14,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+ULBS,3,3,3,match,2018-12-25,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+UTMK,3,3,3,match,1997-10-16,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf
+UTMKp,2,2,2,match,1997-10-16,https://kase.kz/files/normative_base/liquid_2026_nov_eng.pdf

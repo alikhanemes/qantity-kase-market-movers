@@ -1,0 +1,8 @@
+{
+  "as_of": "2026-11-26T08:00:00+05:00",
+  "checked_at": "2026-11-26T08:01:00+05:00",
+  "reviewer": "Codex parent factual preflight",
+  "sources": [{"url": "https://kase.kz/en/information/news/show/1578481", "published_at": "2026-10-23T12:45:00+05:00"}],
+  "closures": [{"start": "2026-11-26", "end": "2026-11-26", "market": "KASE Global", "currency": "USD", "tickers": [], "reason": "USD-settled KASE Global holiday", "source_url": "https://kase.kz/en/information/news/show/1578481"}],
+  "note": "EXAMPLE ONLY. Each morning review the official equity calendar and current notices, including cash versus repo scope. Save a new dated receipt; never reuse this example as today's review."
+}

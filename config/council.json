@@ -1,0 +1,47 @@
+{
+  "version": 3,
+  "launcher": "isolated_signed_in_cli",
+  "authorization": "User explicitly approved GPT-6.1 Sol for council reviewers on 2026-12-01: checkers/outsider medium, guards high; Luna, isolation and no-order safeguards unchanged.",
+  "models": {
+    "worker": [
+      "gpt-6-luna",
+      "low"
+    ],
+    "checker": [
+      "gpt-6.1-sol",
+      "medium"
+    ],
+    "broker_guard": [
+      "gpt-6.1-sol",
+      "high"
+    ],
+    "strategist_guard": [
+      "gpt-6.1-sol",
+      "high"
+    ],
+    "price_guard": [
+      "gpt-6.1-sol",
+      "high"
+    ],
+    "outsider": [
+      "gpt-6.1-sol",
+      "medium"
+    ]
+  },
+  "service_tier": "default",
+  "max_parallel": 3,
+  "execution_meetup": {
+    "enabled": true,
+    "private_roles": [
+      "broker_guard",
+      "strategist_guard",
+      "price_guard"
+    ],
+    "chair": "strategist_guard",
+    "approval_roles": [
+      "broker_guard",
+      "price_guard"
+    ],
+    "authorization": "User explicitly requested concrete execution strategies based on current portfolio/balances on 2026-12-01."
+  }
+}

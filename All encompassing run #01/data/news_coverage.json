@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://kase.kz/api/news?per_page=1000&page=1&language=en&start_date=2026-10-27&end_date=2026-11-26&mode=normal&place=everywhere",
+    "count": 864,
+    "retrieved": 864,
+    "page": 1,
+    "per_page": 1000
+  },
+  {
+    "url": "https://kase.kz/api/news?per_page=5000&page=1&language=ru&start_date=2026-10-27&end_date=2026-11-26&mode=normal&place=everywhere",
+    "count": 866,
+    "retrieved": 866,
+    "page": 1,
+    "per_page": 5000
+  },
+  {
+    "url": "https://kase.kz/api/news?per_page=5000&page=1&language=en&start_date=2026-08-28&end_date=2026-10-26&mode=normal&place=everywhere",
+    "count": 1357,
+    "retrieved": 1357,
+    "page": 1,
+    "per_page": 5000
+  }
+]

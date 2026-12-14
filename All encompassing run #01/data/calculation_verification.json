@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "calculation_spot_checks": 3,
+  "sector_calendars": true,
+  "multi_security_event_dates": true,
+  "missing_volatility_never_reduces_risk_penalty": true,
+  "cache_files_verified": 313,
+  "panel_rows": 3528,
+  "unavailable_panel_rows": 1594,
+  "screen_state_counts": {
+    "traded": 1769,
+    "unavailable": 1514,
+    "verified_no_trade": 77
+  },
+  "full_window_instruments": 67,
+  "full_window_stocks": 53,
+  "full_window_etfs": 14
+}

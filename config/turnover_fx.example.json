@@ -1,0 +1,10 @@
+{
+  "USD": {
+    "from_currency": "KZT",
+    "to_currency": "USD",
+    "rate": null,
+    "timestamp": null,
+    "source": null,
+    "note": "Optional: save as turnover_fx.json with an actual sourced KZT-to-USD multiplier dated at/before the cutoff. This converts historical turnover units for liquidity comparison; it does not convert portfolio cash."
+  }
+}

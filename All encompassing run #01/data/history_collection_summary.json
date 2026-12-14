@@ -1,0 +1,126 @@
+{
+  "history_endpoint": "https://kase.kz/tv-charts/securities/history",
+  "market_holiday_source": "https://kase.kz/en/information/news/show/1580912",
+  "global_holiday": {
+    "date": "2026-11-11",
+    "market": "KASE Global USD",
+    "effect": "excluded from completed Global USD sessions; AIR_KZ and GALP_KZ trade in KZT and use the local calendar"
+  },
+  "global_baseline": "2026-10-27",
+  "global_window": [
+    "2026-10-28",
+    "2026-11-25"
+  ],
+  "local_baseline": "2026-10-28",
+  "local_window": [
+    "2026-10-29",
+    "2026-11-25"
+  ],
+  "markets": {
+    "KASE local": {
+      "instruments": 87,
+      "session_dates": [
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25"
+      ],
+      "row_count": 1827,
+      "state_counts": {
+        "unavailable": 1253,
+        "traded": 574
+      }
+    },
+    "KASE Global": {
+      "instruments": 79,
+      "session_dates": [
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25"
+      ],
+      "row_count": 1659,
+      "state_counts": {
+        "traded": 1278,
+        "unavailable": 381
+      }
+    },
+    "KASE Global (KZT)": {
+      "instruments": 2,
+      "session_dates": [
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25"
+      ],
+      "row_count": 42,
+      "state_counts": {
+        "unavailable": 37,
+        "traded": 5
+      }
+    }
+  },
+  "query_states": {
+    "KASE Global|ok": 77,
+    "KASE Global|extra_ok": 64,
+    "KASE Global|no_data": 4,
+    "KASE Global|extra_no_data": 15,
+    "KASE local|no_data": 56,
+    "KASE local|ok": 31
+  },
+  "failures": [],
+  "deals_available": false,
+  "volume_kzt_validation": "C:\\Users\\Lenovo\\Desktop\\PROJECTS\\KASE Ant Colony\\All encompassing run #01\\data\\history_probe_volume_validation.json",
+  "output": "C:\\Users\\Lenovo\\Desktop\\PROJECTS\\KASE Ant Colony\\All encompassing run #01\\data\\history_normalized.csv"
+}

@@ -1,0 +1,10 @@
+{
+  "spot_checks_passed": 3,
+  "liquidity_counts": {
+    "match": 177,
+    "class discrepancy": 15,
+    "not in month-start list": 3
+  },
+  "archive_daily_comparisons": 91,
+  "archive_daily_discrepancies": []
+}

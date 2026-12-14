@@ -1,0 +1,36 @@
+{
+  "1580087": {
+    "approval_date": "2026-10-08",
+    "record_date": "2026-10-14",
+    "payment_date": "2026-11-09",
+    "payment_start_date": "2026-11-01",
+    "date_source_url": "https://kase.kz/en/investors/shares/KEGC",
+    "review_note": "KEGOC instrument dividend table supplies protocol (approval), fixation (record), and payment-start dates. KASE's November 10 announcement states actual payment on November 9. Keep start and actual payment separate. Record date precedes the 20-session window; payment date alone is not an ex-date.",
+    "return_distortion_review": false
+  },
+  "1580529": {
+    "event_kind": "subsidiary_distribution",
+    "approval_date": "2026-11-13",
+    "date_source_url": "https://kase.kz/en/information/news/show/1580529",
+    "review_note": "MunaiTas pays its participants, including parent KazTransOil. This is not a declared dividend on KZTO shares and is not a KZTO ex-dividend adjustment.",
+    "return_distortion_review": false
+  },
+  "1579995": {
+    "date_source_url": "https://kase.kz/files/emitters/KSPI/kspi_relizs_091126_en.pdf",
+    "review_note": "Headline says 2024, but the attached issuer release is dated November 9, 2026 and explicitly covers Q3 and 9M 2026. Treat headline year as a verified source typo; preserve original headline.",
+    "reporting_year_verified": 2026
+  },
+  "1578911": {
+    "scheduled_date": "2026-12-11",
+    "date_source_url": "https://kase.kz/files/emitters/BAST/bast_special_shareholders_meeting_info_111226_128.pdf",
+    "review_note": "KASE body dateline says October 29, 2025, whereas publication metadata/footer say 2026. Attached issuer notice is dated October 27, 2026 and confirms December 11, 2026 absentee-vote results/meeting. Agenda is auditor selection, not a verified capital raise."
+  },
+  "1579753": {
+    "review_note": "Publication metadata is November 5, 2026 but body states November 6, 2025 for suspension. Original year preserved as inconsistent; explicit resumption November 16, 2026 is past and receives no forward-event credit.",
+    "date_source_url": "https://kase.kz/en/information/news/show/1579753"
+  },
+  "1577993": {
+    "review_note": "The explicit repo resumption date November 26 coincides with the Global USD holiday. This is a scheduled restriction date, not evidence of an executable cash-share session; verify the subsequent session.",
+    "date_source_url": "https://kase.kz/en/information/news/show/1580912"
+  }
+}

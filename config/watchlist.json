@@ -1,0 +1,30 @@
+{
+  "effective_from": "2026-12-02",
+  "retired": ["CCBNp", "CRM_KZ"],
+  "added": [
+    {
+      "ticker": "IBIT_KZ",
+      "issuer": "iShares Bitcoin Trust ETF",
+      "market": "KASE Global",
+      "currency": "USD",
+      "instrument_type": "ETF",
+      "primary_source_urls": "https://kase.kz/en/investors/mifs/IBIT_KZ"
+    },
+    {
+      "ticker": "ANT_KZ",
+      "issuer": "Anthropic PBC",
+      "market": "KASE Global",
+      "currency": "USD",
+      "instrument_type": "ordinary share",
+      "primary_source_urls": "https://kase.kz/en/investors/shares/ANT_KZ"
+    },
+    {
+      "ticker": "ETHA_KZ",
+      "issuer": "iShares Ethereum Trust ETF",
+      "market": "KASE Global",
+      "currency": "USD",
+      "instrument_type": "ETF",
+      "primary_source_urls": "https://kase.kz/en/investors/mifs/ETHA_KZ"
+    }
+  ]
+}
